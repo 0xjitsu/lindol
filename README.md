@@ -1,4 +1,51 @@
-# Lindol
+<div align="center">
+
+# 🌏 Lindol · Quakes near me
+
+**"May lindol ba malapit sa akin?" Recent earthquakes near any Philippine city, with magnitude, depth, distance and time in PHT.**
+
+
+[![Open the live app](https://img.shields.io/badge/open-live_app-2f81f7?style=for-the-badge&labelColor=0d1117)](https://lindol-one.vercel.app)
+<br>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square&labelColor=0d1117)](LICENSE)
+[![Data](https://img.shields.io/badge/USGS-1f6feb?style=flat-square&labelColor=0d1117)](https://earthquake.usgs.gov/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&labelColor=0d1117)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&labelColor=0d1117)](https://vitejs.dev)
+[![Public good](https://img.shields.io/badge/public--good-0b7d70?style=flat-square&labelColor=0d1117)](#-how-to-use)
+[![Philippines](https://img.shields.io/badge/Philippines-0038A8?style=flat-square&labelColor=0d1117)](#-how-to-use)
+[![English and Tagalog](https://img.shields.io/badge/EN_%2F_Tagalog-f0a500?style=flat-square&labelColor=0d1117)](#-how-to-use)
+
+[▶️ Preview](#preview) · [📸 Screenshots](#-screenshots) · [🚀 How to Use](#-how-to-use) · [🤖 For AI Agents](#-for-ai-agents)
+
+</div>
+
+<a id="preview"></a>
+
+## ▶️ Preview
+
+<div align="center">
+
+<img src="docs/media/showcase.gif" width="800" alt="Animated tour of Lindol: picking a city, changing radius, period and minimum magnitude, and the earthquake list with the Duck, Cover and Hold card.">
+
+</div>
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/media/desktop.jpg" alt="Lindol on desktop: city search, radius, period and minimum magnitude controls, and the earthquake list."></td>
+    <td align="center" width="50%"><img src="docs/media/mobile.jpg" width="240" alt="Lindol on a phone, with the city and filter controls stacked."></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🔎 Find quakes near you</b><br><sub>Pick a city, radius, period and minimum magnitude.</sub></td>
+    <td align="center"><b>📱 Made for phones</b><br><sub>Mobile-first layout with an English / Tagalog toggle.</sub></td>
+  </tr>
+</table>
+
+---
+
+## Lindol
 
 **"May lindol ba malapit sa akin?"** A free, public-good web tool that lists recent earthquakes near any Philippine city: magnitude (with type), depth, distance and compass direction from the city, and time in **PHT** (Asia/Manila, UTC+8). It also has a short **Duck, Cover and Hold** card and a clear link to **PHIVOLCS** for official bulletins and tsunami advisories. English and Tagalog.
 
@@ -41,3 +88,37 @@ Donate: https://github.com/sponsors/0xjitsu <!-- TODO: placeholder until Berna p
 
 ## License
 MIT
+
+## 🚀 How to Use
+
+### ⚡ Quick Start
+
+```bash
+git clone https://github.com/0xjitsu/lindol.git
+cd lindol
+npm ci
+npm run dev       # local dev server
+```
+Or just open the live app: https://lindol-one.vercel.app
+
+### 🧭 Workflows
+
+1. 🏙️ **Pick your city.** Type a Philippine city, or tap **Use my location** (it only runs after you tap it, and the coordinates stay on your device).
+2. 🎚️ **Narrow the search.** Choose the radius, the period and the minimum magnitude.
+3. 📋 **Read the list.** Each quake shows magnitude, depth, distance and compass direction from your city, and the time in PHT.
+4. 🦺 **Know what to do.** Read the **Duck, Cover and Hold** card, and follow PHIVOLCS for official bulletins and tsunami advisories.
+
+## 🤖 For AI Agents
+
+- Start with this README, especially **Not an official source**, **Data and attribution** and **Limits**.
+- City list: `src/data/cities.json`. Explainers: `src/data/explainers.json`. Safety steps: `src/data/safety.json`. Each cited entry needs a source URL; `npm run smoke` fails otherwise.
+- Checks: `npm run lint`, `npm run build`, `npm run smoke`.
+- README media lives in `docs/media/` (showcase GIF and screenshots).
+
+<div align="center">
+
+**Know what shook near you. 🌏**
+
+Made by [Berna Misa](https://github.com/0xjitsu)
+
+</div>
